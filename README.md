@@ -3,7 +3,7 @@
 > 🍚 **오늘 점심, 공지를 다시 찾지 말고 한 번에 확인하세요.**
 >
 > 싸밥서울은 SSAFY 서울캠퍼스 구성원을 위한 주간 식단 확인 페이지입니다.
-> ![](docs/notion/character.png)
+> ![](assets/images/character.png)
 
 ## 🍽️ 싸밥서울이란?
 
@@ -25,14 +25,14 @@
 
 월요일부터 금요일까지의 20층·10층 메뉴를 나란히 확인할 수 있습니다. 이번 주 식단을 미리 살펴보거나 요일별 메뉴를 비교할 때 편리해요.
 
-![](docs/notion/desktop.png)
+![](assets/images/guide/desktop.png)
 ### 📱 모바일에서는
 
 **오늘 메뉴부터 빠르게**
 
 현재 날짜의 메뉴를 중심으로 보여주며, 화면을 좌우로 밀어 다른 요일의 식단도 자연스럽게 이동해 확인할 수 있습니다.
 
-![](docs/notion/mobile.png)
+![](assets/images/guide/mobile.png)
 
 ## 자주 찾는다면 더 편하게
 
@@ -49,7 +49,7 @@
 3. 메뉴에서 **홈 화면에 추가**를 선택합니다.
 4. 오른쪽 위의 **추가**를 누르면 홈 화면에 싸밥서울 아이콘이 생깁니다.
 
-![](docs/notion/iphone.png)
+![](assets/images/guide/iphone.png)
 
 </details>
 
@@ -61,7 +61,7 @@
 3. **현재 페이지 추가**를 누른 뒤 **홈 화면**을 선택합니다.
 4. **추가**를 누르면 홈 화면에 싸밥서울 아이콘이 생깁니다.
 
-![](docs/notion/android.png)
+![](assets/images/guide/android.png)
 
 </details>
 
@@ -70,7 +70,7 @@
 
 싸밥서울 페이지를 연 뒤 주소창 오른쪽의 **별표(☆)**를 누르거나, Windows에서는 **Ctrl+D**, Mac에서는 **Command+D**를 누르세요.
 
-![](docs/notion/pc-bookmark.png)
+![](assets/images/guide/pc-bookmark.png)
 
 </details>
 

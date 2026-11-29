@@ -24,6 +24,6 @@ html[data-theme="autumn"] {
 html[data-theme="autumn"] .hero-copy::after {
   content:"";position:absolute;right:-8px;bottom:-20px;
   width:125px;height:125px;pointer-events:none;opacity:.14;transform:rotate(-18deg);
-  background:url('../themes/leaf.svg') center/contain no-repeat;
+  background:url('../../assets/images/leaf.svg') center/contain no-repeat;
 }
 html[data-theme="autumn"] .hero-mobile-content { position:relative;z-index:1; }

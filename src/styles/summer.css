@@ -1,0 +1,59 @@
+html[data-theme="summer"] {
+  --text:#173c3d;
+  --muted:#3b6063;
+  --brand:#075c58;
+  --accent:#076966;
+  --accent-soft:#dcf3ec;
+  --floor20:var(--accent);
+  --floor10:#865218;
+  --floor10-soft:#fff0ce;
+  --line:#c9e5de;
+  --page-bg:radial-gradient(ellipse at 90% 0%,#c7efea,transparent 55%),linear-gradient(158deg,#f1fcf8,#eef8fc);
+  --surface:#fcfffe;
+  --surface-soft:rgba(248,255,252,.88);
+  --panel:#e4f4ef;
+  --calendar-bg:#f6fffb;
+  --control-bg:#f7fffc;
+  --control-hover:#e4f5ef;
+  --date-selected:#d5f1e8;
+  --date-selected-border:#5fada2;
+  --badge-bg:#fff0ce;
+  --badge-text:#764919;
+}
+
+html[data-theme="summer"] .hero-copy {
+  color:#f5fffd;
+  border-color:#166f72;
+  background:linear-gradient(112deg,#074b50 18%,#08636a 65%,#138688);
+}
+
+html[data-theme="summer"] .hero-copy::after {
+  content:"";
+  position:absolute;
+  inset:0 0 0 42%;
+  pointer-events:none;
+  background:linear-gradient(155deg,#baeae0,#5ac4bd 45%,#288d9b);
+  clip-path:shape(from 0% 100%, curve to 39% 76% with 18% 96% / 29% 92%, curve to 68% 38% with 52% 56% / 58% 28%, curve to 85% 62% with 78% 45% / 78% 63%, curve to 100% 40% with 91% 63% / 97% 53%, line to 100% 100%, close);
+}
+
+html[data-theme="summer"] .hero-copy::before {
+  content:"";
+  position:absolute;
+  z-index:1;
+  inset:0 0 0 42%;
+  pointer-events:none;
+  background:linear-gradient(150deg,#7fd2ca 30%,#e1faf4 62%,#8fd9d3 80%);
+  clip-path:shape(from 0% 100%, curve to 43% 85% with 20% 98% / 35% 95%, curve to 69% 55% with 55% 68% / 62% 44%, curve to 85% 76% with 77% 62% / 79% 75%, curve to 100% 55% with 91% 78% / 98% 66%, line to 100% 65%, curve to 85% 84% with 96% 74% / 91% 85%, curve to 69% 62% with 77% 84% / 76% 68%, curve to 43% 92% with 61% 54% / 55% 76%, curve to 0% 100% with 32% 100% / 19% 100%, close);
+}
+
+html[data-theme="summer"] .hero-mobile-content { position:relative;z-index:2; }
+html[data-theme="summer"] .hero h1 strong { color:#ffdf98; }
+html[data-theme="summer"] .subtitle { color:#d3f2ee; }
+html[data-theme="summer"] .today-card {
+  background:radial-gradient(circle at 86% 48%,#d2f0e9,transparent 62%),var(--surface);
+}
+
+@media (max-width:1100px) {
+  html[data-theme="summer"] .hero-copy::before,
+  html[data-theme="summer"] .hero-copy::after { opacity:.48; }
+}

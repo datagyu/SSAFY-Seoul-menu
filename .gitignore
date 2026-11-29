@@ -10,10 +10,8 @@ codex-artifacts/
 codex-*.log
 codex-*.jsonl
 
-# Local verification records and generated screenshots
+# Local tests and verification outputs
+/tests/
 /VERIFICATION.md
-/qa/*-results.json
-/qa/screenshots/
-/qa/clarity/
 /playwright-report/
 /test-results/

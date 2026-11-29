@@ -1,0 +1,55 @@
+html[data-theme="spring"] {
+  --text:#283b28;
+  --muted:#4e6249;
+  --brand:#36592e;
+  --accent:#3d6834;
+  --accent-soft:#e3f0da;
+  --floor20:var(--accent);
+  --floor10:#5e642c;
+  --floor10-soft:#edf0d5;
+  --line:#d4e4cb;
+  --page-bg:radial-gradient(ellipse at 0 0,#d9ebc9,transparent 54%),linear-gradient(158deg,#f6faef,#edf5e4);
+  --surface:#fdfff9;
+  --surface-soft:rgba(252,255,247,.88);
+  --panel:#eaf3e2;
+  --calendar-bg:#f7fcf2;
+  --control-bg:#f9fcf4;
+  --control-hover:#ebf4e2;
+  --date-selected:#dcedd0;
+  --date-selected-border:#78a16a;
+  --badge-bg:#e5f0da;
+  --badge-text:#416036;
+}
+
+html[data-theme="spring"] .hero-copy {
+  background:linear-gradient(105deg,#f5faed 25%,#e9f3dd 73%,#d8eac8);
+}
+
+html[data-theme="spring"] .today-card {
+  background:radial-gradient(circle at 86% 48%,#e0efcf,transparent 62%),var(--surface);
+}
+
+html[data-theme="spring"] .hero-copy::after {
+  content:"";
+  position:absolute;
+  right:4%;
+  bottom:0;
+  width:clamp(110px,23vw,230px);
+  height:88%;
+  pointer-events:none;
+  background:linear-gradient(112deg,#accc92,#6f9d59 53%,#9cbd7e);
+  clip-path:polygon(
+    19% 100%,18% 86%,14% 73%,8% 65%,15% 68%,22% 78%,26% 91%,
+    33% 100%,32% 77%,27% 56%,20% 44%,26% 49%,33% 59%,39% 76%,43% 100%,
+    48% 100%,48% 75%,47% 53%,44% 32%,40% 19%,45% 23%,50% 34%,54% 52%,57% 74%,58% 100%,
+    61% 100%,63% 78%,67% 61%,73% 49%,80% 42%,74% 53%,70% 68%,67% 86%,67% 100%,
+    73% 100%,77% 88%,83% 77%,92% 71%,86% 80%,81% 90%,79% 100%
+  );
+  opacity:.62;
+}
+
+html[data-theme="spring"] .hero-mobile-content { position:relative;z-index:1; }
+
+@media (max-width:1100px) {
+  html[data-theme="spring"] .hero-copy::after { opacity:.3; }
+}

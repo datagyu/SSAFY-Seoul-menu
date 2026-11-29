@@ -1,0 +1,91 @@
+.hero-blossoms { display:none; }
+
+html[data-theme="blossom"] {
+  --text:#432c36;
+  --muted:#6c4958;
+  --brand:#7d2e51;
+  --accent:#973b62;
+  --accent-soft:#fae0eb;
+  --floor20:var(--accent);
+  --floor10:#526044;
+  --floor10-soft:#eaf0e2;
+  --line:#edceda;
+  --page-bg:radial-gradient(ellipse at 92% 0%,#f9dce7,transparent 55%),linear-gradient(155deg,#fff7f7,#f9edf1);
+  --surface:#fffdfd;
+  --surface-soft:rgba(255,250,252,.88);
+  --panel:#faeaf0;
+  --calendar-bg:#fffbfc;
+  --control-bg:#fffbfc;
+  --control-hover:#fce8f0;
+  --date-selected:#f9deea;
+  --date-selected-border:#b96b8a;
+  --badge-bg:#f7e6ee;
+  --badge-text:#72425a;
+  --shadow-content:0 4px 14px rgba(119,47,77,.06);
+  --shadow-floating:0 6px 20px rgba(119,47,77,.09);
+}
+
+html[data-theme="blossom"] .hero-copy {
+  background:linear-gradient(105deg,#fff8f7 26%,#fff0f4 61%,#f7d5e4);
+}
+
+html[data-theme="blossom"] .today-card {
+  background:radial-gradient(ellipse at 100% 26%,#fae0eb,transparent 70%),var(--surface);
+}
+
+html[data-theme="blossom"] .hero-mobile-content { position:relative; }
+
+html[data-theme="blossom"] .hero-blossoms {
+  display:block;
+  position:absolute;
+  inset:0 0 0 auto;
+  width:min(41%,315px);
+  pointer-events:none;
+}
+
+.hero-blossoms::before,.hero-blossoms::after {
+  content:"";
+  position:absolute;
+  border-top:3px solid #b97b91;
+  border-radius:50%;
+}
+
+.hero-blossoms::before {
+  top:36%;right:-14%;
+  width:107%;height:45%;
+  transform:rotate(-19deg);
+}
+
+.hero-blossoms::after {
+  top:36%;right:10%;
+  width:46%;height:40%;
+  border-width:2px;
+  transform:rotate(22deg);
+}
+
+.hero-blossoms span {
+  position:absolute;
+  top:var(--y);left:var(--x);
+  width:var(--size);aspect-ratio:1;
+  transform:translate(-50%,-50%) rotate(var(--angle,0deg));
+  background:
+    radial-gradient(circle,#b14d73 22%,#ed97b5 29% 42%,transparent 47%) center / 24% 24% no-repeat,
+    radial-gradient(ellipse at 50% 59%,#ffd9e6 15%,#f5adc8 65%,transparent 72%) 50% 0% / 38% 56% no-repeat,
+    radial-gradient(ellipse at 46% 58%,#ffe6ee 14%,#f3a8c4 65%,transparent 73%) 100% 34% / 56% 37% no-repeat,
+    radial-gradient(ellipse at 44% 40%,#ffd8e6 19%,#eda0be 65%,transparent 73%) 86% 100% / 40% 53% no-repeat,
+    radial-gradient(ellipse at 53% 43%,#ffe1ec 17%,#f3aac6 65%,transparent 73%) 14% 100% / 40% 53% no-repeat,
+    radial-gradient(ellipse at 57% 58%,#ffe9f0 14%,#f5b2cc 65%,transparent 73%) 0% 34% / 56% 37% no-repeat;
+}
+
+.hero-blossoms span:nth-child(1) { --x:15%;--y:57%;--size:37px;--angle:-13deg; }
+.hero-blossoms span:nth-child(2) { --x:35%;--y:44%;--size:56px;--angle:19deg; }
+.hero-blossoms span:nth-child(3) { --x:51%;--y:36%;--size:37px;--angle:-22deg; }
+.hero-blossoms span:nth-child(4) { --x:67%;--y:23%;--size:58px;--angle:7deg; }
+.hero-blossoms span:nth-child(5) { --x:88%;--y:25%;--size:45px;--angle:27deg; }
+.hero-blossoms span:nth-child(6) { --x:70%;--y:64%;--size:42px;--angle:-18deg; }
+.hero-blossoms span:nth-child(7) { --x:93%;--y:50%;--size:28px;--angle:31deg; }
+
+@media (max-width:1100px) {
+  html[data-theme="blossom"] .hero-blossoms { opacity:.42; }
+  .hero-blossoms span { width:calc(var(--size) * .72); }
+}
